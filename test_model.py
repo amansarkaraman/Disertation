@@ -9,3 +9,4 @@ prediction = model.predict(text)
 
 print("Prediction:")
 print(prediction)
+print("Yes correct")
